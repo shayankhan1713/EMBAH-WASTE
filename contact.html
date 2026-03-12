@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | EMBAH WASTE</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">EMBAH <span>WASTE</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="operations.html">Operations</a></li>
+        <li><a href="agents.html">Agents</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>Contact EMBAH WASTE</h1>
+    <p>Get in touch for waste collection, partnerships, or inquiries</p>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>Contact Information</h2>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3>Phone</h3>
+        <p><a href="tel:+233000000000">+233 XX XXX XXXX</a></p>
+        <p><em>Update with your contact number</em></p>
+      </div>
+      <div class="card">
+        <h3>Email</h3>
+        <p><a href="mailto:info@embahwaste.com">info@embahwaste.com</a></p>
+        <p><em>Update with your email address</em></p>
+      </div>
+      <div class="card">
+        <h3>Response Times</h3>
+        <p>We respond to inquiries within 24 hours and resolve complaints within 3 working days.</p>
+      </div>
+      <div class="card">
+        <h3>Service Locations</h3>
+        <p>Ghana – Door-to-door waste collection in our service areas. Contact us to check availability in your area.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--gray-100);" id="register">
+    <div class="section-title">
+      <h2>Register for Waste Collection</h2>
+      <p>Fill out the form below to sign up for our services</p>
+    </div>
+    <form class="contact-form" id="registrationForm">
+      <div class="form-group">
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required placeholder="Your full name">
+        <span class="form-error" id="nameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" required placeholder="e.g. 0244 123 456">
+        <span class="form-error" id="phoneError"></span>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com">
+        <span class="form-error" id="emailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="address">Address / Location *</label>
+        <input type="text" id="address" name="address" required placeholder="Street, area, city">
+        <span class="form-error" id="addressError"></span>
+      </div>
+      <div class="form-group">
+        <label for="type">Customer Type</label>
+        <select id="type" name="type">
+          <option value="household">Household</option>
+          <option value="business">Business</option>
+          <option value="institution">Institution (School/Hospital)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Additional Message</label>
+        <textarea id="message" name="message" placeholder="Any special requirements or questions?"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Registration</button>
+    </form>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>General Contact Form</h2>
+      <p>For general inquiries, feedback, or complaints</p>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <label for="contactName">Name *</label>
+        <input type="text" id="contactName" name="contactName" required placeholder="Your name">
+        <span class="form-error" id="contactNameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="contactEmail">Email *</label>
+        <input type="email" id="contactEmail" name="contactEmail" required placeholder="your@email.com">
+        <span class="form-error" id="contactEmailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="contactSubject">Subject</label>
+        <select id="contactSubject" name="contactSubject">
+          <option value="inquiry">General Inquiry</option>
+          <option value="complaint">Complaint</option>
+          <option value="feedback">Feedback</option>
+          <option value="agent">Become an Agent</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="contactMessage">Message *</label>
+        <textarea id="contactMessage" name="contactMessage" required placeholder="Your message"></textarea>
+        <span class="form-error" id="contactMessageError"></span>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div><h4>EMBAH WASTE</h4><p>Collecting Waste, No Excuses!</p></div>
+      <div><h4>Quick Links</h4><a href="about.html">About</a><a href="services.html">Services</a><a href="agents.html">Agents</a></div>
+      <div><h4>Connect</h4><div class="footer-social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Twitter">𝕏</a><a href="#" aria-label="Instagram">📷</a></div></div>
+    </div>
+    <div class="footer-bottom">&copy; EMBAH WASTE LTD. Ghana.</div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
